@@ -11,6 +11,11 @@
 ## ダウンロード
 ### ver0.1
 https://github.com/nanatasu/orcish-inn_jp/archive/master.zip
+####対応バージョン
+Orcish Inn 0.0.9
+作成日
+2015/5/15
+翻訳範囲
 * チュートリアル
 * UIのツールチップの一部
 * クラン説明文
