@@ -2,7 +2,7 @@
 
 ## ダウンロード
 ### ver0.1
-https://github.com/nanatasu/orcish-inn_jp/archive/master.zip
+https://github.com/nanatasu/orcish-inn_jp/archive/v0.1.zip
 ####対応バージョン
 Orcish Inn 0.0.9
 ####作成日
