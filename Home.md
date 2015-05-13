@@ -1,9 +1,5 @@
 # Orcish Inn 日本語化データ置き場
 
-## 作成者
-* languageデータ：ななたす（https://twitter.com/nanatasu）
-* fontデータ：tktk（https://twitter.com/nanatasu）
-
 ## ダウンロード
 ### ver0.1
 https://github.com/nanatasu/orcish-inn_jp/archive/master.zip
@@ -16,6 +12,10 @@ Orcish Inn 0.0.9
 * UIのツールチップの一部
 * クラン説明文
 * アップデート説明文
+
+## 作成者
+* languageデータ：ななたす（https://twitter.com/nanatasu）
+* fontデータ：tktk（https://twitter.com/nanatasu）
 
 ## Orcish Inn
 Game Design, Graphics, Programming by Steven Colling (@StevenColling, info@stevencolling.com)
