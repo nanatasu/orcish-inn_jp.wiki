@@ -1,3 +1,4 @@
+# Orcish Inn 日本語化データ置き場
 ## ダウンロード
 ### ver0.1
 https://github.com/nanatasu/orcish-inn_jp/archive/v0.1.zip
