@@ -6,7 +6,7 @@ https://github.com/nanatasu/orcish-inn_jp/archive/v0.1.zip
 ####対応バージョン
 Orcish Inn 0.0.9
 ####作成日
-2015/5/15
+2015/5/14
 ####翻訳範囲
 * チュートリアル
 * UIのツールチップの一部
