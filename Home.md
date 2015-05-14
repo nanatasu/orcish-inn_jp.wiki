@@ -15,7 +15,7 @@ Orcish Inn 0.0.9
 
 ## 作成者
 * languageデータ：ななたす（https://twitter.com/nanatasu）
-* fontデータ：tktk（https://twitter.com/nanatasu）
+* fontデータ：tktk（https://twitter.com/tktk_1）
 
 ## Orcish Inn
 http://orcish-inn.stevencolling.com/  
