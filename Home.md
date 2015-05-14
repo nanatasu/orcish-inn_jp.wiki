@@ -14,8 +14,8 @@ Orcish Inn 0.0.9
 * アップデート説明文
 
 ## 作成者
-* languageデータ：ななたす（https://twitter.com/nanatasu）
-* fontデータ：tktk（https://twitter.com/tktk_1）
+* languageデータ： ななたす（https://twitter.com/nanatasu）
+* fontデータ： tktk（https://twitter.com/tktk_1）
 
 ## Orcish Inn
 http://orcish-inn.stevencolling.com/  
