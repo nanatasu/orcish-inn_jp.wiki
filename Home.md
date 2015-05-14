@@ -18,7 +18,9 @@ Orcish Inn 0.0.9
 * fontデータ：tktk（https://twitter.com/nanatasu）
 
 ## Orcish Inn
-Game Design, Graphics, Programming by Steven Colling (@StevenColling, info@stevencolling.com)
-http://orcish-inn.stevencolling.com/
+http://orcish-inn.stevencolling.com/  
+Game Design, Graphics, Programming by Steven Colling  
+(@StevenColling, info@stevencolling.com)
+
 
 
